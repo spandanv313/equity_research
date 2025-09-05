@@ -1,0 +1,10 @@
+2025-08-31 11:47:18,817 — streamlit_app — INFO — Received query: What is NSE?
+2025-08-31 11:52:18,706 — streamlit_app — INFO — Received query: what is nse
+2025-08-31 11:56:37,095 — streamlit_app — INFO — Received query: What is nse
+2025-08-31 11:56:40,118 — streamlit_app — ERROR — Query failed: No module named 'openai.api_resources'
+Traceback (most recent call last):
+  File "C:\Users\spand\OneDrive\Desktop\LLM\equity_research_tool\app.py", line 54, in <module>
+    result = run_query(query, file_path)
+  File "C:\Users\spand\OneDrive\Desktop\LLM\equity_research_tool\qa_pipeline.py", line 10, in run_query
+    vectorstore = pickle.load(f)
+ModuleNotFoundError: No module named 'openai.api_resources'
